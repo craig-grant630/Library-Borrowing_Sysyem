@@ -1,0 +1,11 @@
+[
+    {
+        "isbn": "978-3456-76543-2",
+        "title": "Y",
+        "author": "t",
+        "genre": "Fantasy",
+        "year": 2002,
+        "total_copies": 7,
+        "available_copies": 7
+    }
+]
